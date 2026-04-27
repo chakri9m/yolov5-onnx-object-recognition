@@ -8,7 +8,7 @@ torchvision>=0.9.0
 # Plotting
 
 pandas>=1.1.4
-seaborn>=0.11.0
+seaborn>=0.13.2
 
 # Export
 
